@@ -2,7 +2,7 @@ import random
 # Exercise 1A - Fisher Yates Shuffle
 # i am using this method because it gives every permutation equal chance.
 # i start from last index and swap it with a random index from 0 to i.
-# after placing one element at index i, I don't touch that index again.
+# after placing one element at index i,i don't touch that index again.
 # this avoids bias and also works in O(n) time with O(1) extra space.
 arr=[1,2,3,4,5,6]
 n = len(arr)
